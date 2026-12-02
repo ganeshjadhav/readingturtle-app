@@ -1,0 +1,4 @@
+assets/index-B31cMvkA.css
+assets/index-V8q82tYP.js
+assets/ponyfill-BcC5E3Ro.js
+assets/zxing_reader-DphUacma.wasm
