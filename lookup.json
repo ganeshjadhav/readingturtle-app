@@ -1,4 +1,4 @@
 {
-  "_note": "ReadingTurtle phones read this file to look up barcodes. Paste your Google Books API key between the quotes below. This repository is PUBLIC, so only use a key limited to the Books API and to https://ganeshjadhav.github.io/* in Google Cloud.",
-  "googleBooksKey": ""
+  "_note": "ReadingTurtle phones read this file to look up barcodes. Written by the app (Me > Book lookups).",
+  "googleBooksKey": "AIzaSyDRo9KCBeG0pS4UCYTarebgOx0A00ZPz0Y"
 }
