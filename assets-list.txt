@@ -1,4 +1,4 @@
-assets/index-BS9dyUfY.js
 assets/index-BiOCHq84.css
+assets/index-CF2GOQbu.js
 assets/ponyfill-BcC5E3Ro.js
 assets/zxing_reader-DphUacma.wasm
